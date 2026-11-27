@@ -1,0 +1,13 @@
+﻿panel,item,gini,weighting
+a,2050 REF,0.05270720394305273,unweighted
+a,2050 BEV,0.046009045404408866,unweighted
+b,Absolute improvement,0.6395705132964913,unweighted
+b,Relative improvement,0.6957081888449483,unweighted
+c,2050 REF,0.09204664735204116,projected 2050 pop
+c,2050 REF,0.09355814690776698,fixed 2024 pop
+c,2050 BEV,0.07998665160738982,projected 2050 pop
+c,2050 BEV,0.08026571253114612,fixed 2024 pop
+c,REF,0.09237443134766421,projected pop (critic_m13)
+c,BEV,0.08031822687030077,projected pop (critic_m13)
+c,REF,0.0764476101662468,projected pop (critic)
+c,BEV,0.07435390465617608,projected pop (critic)

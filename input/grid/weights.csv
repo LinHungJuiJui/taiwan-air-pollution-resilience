@@ -1,0 +1,19 @@
+﻿family,indicator,Q,W,W_original,label,dimension
+asis,bus,2.4635202848223557e-05,2.3164039578342866e-06,2.31e-06,Public transport alternatives,Reduce traffic-related emissions
+asis,walk,4.503653720885339e-05,4.234704852258273e-06,4.23e-06,Walkability,Reduce traffic-related emissions
+asis,bike,0.00018718144538296388,1.7600335730521736e-05,1.76e-05,Bikeability,Reduce traffic-related emissions
+asis,slope,0.4650160476914434,0.04372462528379754,0.043724625,Topographic constraint,Reduce traffic-related emissions
+asis,height,0.16241950376621378,0.015272014753500124,0.015272015,Ventilation and dispersion,Attenuate concentrations
+asis,vulnerable,2.8173998599492296,0.264915057797414,0.264915058,Vulnerable populations,Mitigate population exposure
+asis,popden,4.2787221113609455,0.40232056923956966,0.402320581,Population distribution,Mitigate population exposure
+asis,ndvi,0.6648048352372268,0.06251040679545,0.062510407,Green coverage,Mitigate population exposure
+asis,emission,2.24648731455389,0.21123317468572794,0.211233169,Emission intensity,Transportation electrification
+main,bus,2.4635202848223557e-05,2.199544746249047e-06,2.31e-06,Public transport alternatives,Reduce traffic-related emissions
+main,walk,4.503653720885339e-05,4.021070149788776e-06,4.23e-06,Walkability,Reduce traffic-related emissions
+main,bike,0.00018718144538296388,1.6712424384079702e-05,1.76e-05,Bikeability,Reduce traffic-related emissions
+main,slope,0.4650160476914434,0.04151878151451739,0.043724625,Topographic constraint,Reduce traffic-related emissions
+main,height,0.16241950376621378,0.014501563814933798,0.015272015,Ventilation and dispersion,Attenuate concentrations
+main,vulnerable,2.8173998599492296,0.2515504783221622,0.264915058,Vulnerable populations,Mitigate population exposure
+main,popden,4.311628738378205,0.38496213721901823,0.402320581,Population distribution,Mitigate population exposure
+main,ndvi,0.6648048352372268,0.05935684766372644,0.062510407,Green coverage,Mitigate population exposure
+main,emission,2.7786113220999584,0.24808725842636178,0.211233169,Emission intensity,Transportation electrification

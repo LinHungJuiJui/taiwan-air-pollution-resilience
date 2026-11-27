@@ -1,0 +1,9 @@
+﻿panel,item,gini,weighting
+a,2050 REF,0.030129230370095073,unweighted
+c,2050 REF,0.02569447786160961,projected 2050 pop
+c,2050 REF,0.03139107723842227,fixed 2024 pop
+a,2050 BEV,0.02510380042798155,unweighted
+c,2050 BEV,0.021468956288700825,projected 2050 pop
+c,2050 BEV,0.02581175174415562,fixed 2024 pop
+b,Absolute improvement,0.5876274590223118,unweighted
+b,Relative improvement,0.6183653752291445,unweighted

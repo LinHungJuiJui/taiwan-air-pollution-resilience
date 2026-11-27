@@ -1,0 +1,11 @@
+﻿,label,capacity,critic_m,critic_m13,critic,equal9,equal3cap
+bus,Bus stop density,Decrease traffic-related emissions,0.0,0.0,0.0154,0.1111,0.0667
+walk,Sidewalk coverage,Decrease traffic-related emissions,0.0,0.0,0.0184,0.1111,0.0667
+bike,Cycling lane density,Decrease traffic-related emissions,0.0,0.0,0.0273,0.1111,0.0667
+slope,Terrain slope,Decrease traffic-related emissions,0.0415,0.0417,0.2674,0.1111,0.0667
+emission,"Electrification-related
+emission reduction",Decrease traffic-related emissions,0.2481,0.2473,0.0397,0.1111,0.0667
+height,Surface height,Decrease concentrations,0.0145,0.0142,0.1467,0.1111,0.1667
+ndvi,Vegetation greenness (NDVI),Decrease concentrations,0.0594,0.0655,0.1468,0.1111,0.1667
+vulnerable,Facility exposure,Decrease exposure,0.2516,0.2546,0.2925,0.1111,0.1667
+popden,Population density,Decrease exposure,0.385,0.3767,0.0457,0.1111,0.1667

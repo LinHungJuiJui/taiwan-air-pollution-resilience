@@ -1,0 +1,13 @@
+﻿marker,effect,weights,CI
+lowincome_pct,dR_road,pop_2050,0.1879425709505329
+lowincome_pct,burden,pop_2050,-0.14839873616768043
+lowincome_pct,dR_policy,pop_2050,0.19242808828776575
+lowincome_pct,dR_policy,pop_2024 (sens.),0.24543061365883995
+elderly_2045,dR_road,pop_2050,-0.1284038259434502
+elderly_2045,burden,pop_2050,0.44212996999404686
+elderly_2045,dR_policy,pop_2050,-0.136012582819261
+elderly_2045,dR_policy,pop_2024 (sens.),-0.21016036805388075
+income_2024,dR_road,pop_2050,0.3574871408773188
+income_2024,burden,pop_2050,-0.025384135727899475
+income_2024,dR_policy,pop_2050,0.36259319152526265
+income_2024,dR_policy,pop_2024 (sens.),0.43665190688802574

@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+# 手動改名的舊圖複本（正式輸出為 fig_*）
+output/figures/R_transition.png
+output/figures/policy_equity.png
+output/figures/policy_effect.png
+output/figures/resilience_effects.png
+output/figures/resilience_indicators_weights.png
